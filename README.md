@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I’m RodriDelga
 
-<!--
-**RodriDelga/RodriDelga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I use code to explore how systems work, from network logs to magnetic braking.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Language | Overview |
+| --- | --- | --- |
+| [Network Log Analysis](https://github.com/RodriDelga/analisis-bitacora-red) | C++ | A project focused on analyzing network log data. |
+| [IoT Project](https://github.com/RodriDelga/ProyectoIoT) | Python | An exploration of connected devices. |
+| [Magnetic Braking](https://github.com/RodriDelga/Freno-Magn-tico) | MATLAB | An engineering project on magnetic braking. |
+| [Solar System](https://github.com/RodriDelga/SolarSystemCode) | Java | A project about the solar system. |
+| [Recycling Game](https://github.com/RodriDelga/JuegoReciclaje) | JavaScript | A recycling-themed game I worked on with classmates as a school project. |
+
+[Browse all my repositories](https://github.com/RodriDelga?tab=repositories)
